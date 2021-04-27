@@ -11,7 +11,7 @@ Welcome to the wiki, you can find documentation related to TapUtils library on h
 - [BlockUtils](https://github.com/Chanakan55991/TapUtils/wiki/BlockUtils)
 
 ## Getting Started
-after putting dependencies into maven, please initialize this maven by putting below code in your main class:
+after putting dependencies into maven, please initialize this library by putting below code in your main class:
 
 ```java
 @Override
