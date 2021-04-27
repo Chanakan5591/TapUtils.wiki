@@ -9,3 +9,15 @@ Welcome to the wiki, you can find documentation related to TapUtils library on h
 - [GroundUtil](https://github.com/Chanakan55991/TapUtils/wiki/GroundUtils)
 - [PlayerUtils](https://github.com/Chanakan55991/TapUtils/wiki/PlayerUtils)
 - [BlockUtils](https://github.com/Chanakan55991/TapUtils/wiki/BlockUtils)
+
+## Getting Started
+after putting dependencies into maven, please initialize this maven by putting below code in your main class:
+
+```java
+@Override
+public void onEnable() {
+    TapUtils.setPlugin(this);
+    TapUtils.setPluginName("PluginName"); //This is use as a prefix for sending message
+    TapUtils.setPrefixColor(ChatColor.GREEN); //Change this to any color you like for prefix
+}
+```
