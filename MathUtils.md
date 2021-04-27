@@ -21,7 +21,7 @@ return **boolean**
 return **boolean**
 
 ### `hypot(double...,float... value)` (simpler hypot function)
-return **double**
+return **double,float**
 
 ### `gcd(double, float number)` (calculate gcd using euclidean)
 return **long**
