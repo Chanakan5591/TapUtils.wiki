@@ -4,7 +4,7 @@ Welcome to the wiki, you can find documentation related to TapUtils library on h
 
 ## Table of Contents
 
-- MathUtils
+- [MathUtils](https://github.com/Chanakan55991/TapUtils/wiki/MathUtils)
 - GroundUtils
 - PlayerUtils
 - BlockUtils
