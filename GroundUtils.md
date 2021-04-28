@@ -5,8 +5,5 @@ here you can find utilities ground-related. the list below contained all functio
 ### `getDistanceFromGround(Player player)` (get distance from ground and player in blocks)
 return **int**
 
-### `getBlockFromGround(Player player)` (get block from ground where the player X,Z axis was)
-return **org.bukkit.block.Block**
-
 ### `isNearGround(Location location)` (check if the location is near ground)
 return **boolean**
