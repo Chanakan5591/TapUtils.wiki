@@ -10,3 +10,6 @@ return **none (void)**
 
 ### `sendToCommandSender(CommandSender commandSender, String message)` send message back to commandSender with color and prefix
 return **none (void)**
+
+### `createItemStack(Material material, int amount, String name, String... lore)` create new item stack
+return **org.bukkit.inventory.ItemStack**
